@@ -1,0 +1,6 @@
+{
+  "name": "decision-board-sidecar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive decision mindmap & checklist sidecar for Antigravity"
+}

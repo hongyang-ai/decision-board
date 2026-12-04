@@ -1,0 +1,11 @@
+{
+  "decision-board-sync": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./hooks/sync-board.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}
