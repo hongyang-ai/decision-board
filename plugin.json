@@ -3,9 +3,9 @@
   "displayName": "决策导图",
   "description": "在右侧辅助面板常驻可交互的思维导图与待办决策清单：大需求讨论时边聊边打勾、记录拍板与否决项、支持双向批注同步。",
   "version": "1.0.0",
-  "author": "hongyanghe789-ops",
-  "homepage": "https://github.com/hongyanghe789-ops/decision-board",
-  "repository": "https://github.com/hongyanghe789-ops/decision-board",
+  "author": "hongyang-ai",
+  "homepage": "https://github.com/hongyang-ai/decision-board",
+  "repository": "https://github.com/hongyang-ai/decision-board",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "把这个大需求拆成决策导图，我们逐块讨论打勾",

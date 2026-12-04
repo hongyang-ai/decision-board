@@ -55,7 +55,7 @@
 ```text
 请帮我从 GitHub 安装「决策导图（decision-board）」Antigravity 插件，全程由你直接操作完成，不要让我手动敲命令：
 
-1. 拉取仓库：从 https://github.com/hongyanghe789-ops/decision-board 安装到 `~/.gemini/config/plugins/decision-board/`（如果目录已存在，直接拉取最新代码或覆盖更新；确保 `plugin.json` 直接位于 `~/.gemini/config/plugins/decision-board/plugin.json`）。
+1. 拉取仓库：从 https://github.com/hongyang-ai/decision-board 安装到 `~/.gemini/config/plugins/decision-board/`（如果目录已存在，直接拉取最新代码或覆盖更新；确保 `plugin.json` 直接位于 `~/.gemini/config/plugins/decision-board/plugin.json`）。
 2. 环境检查与跨平台兼容：
    - 检查本机是否已安装 Node.js（建议 18+），如果未安装请明确提示我。
    - 如果是 macOS / Linux：确保 `~/.gemini/config/plugins/decision-board/hooks/sync-board.sh` 有可执行权限（+x）。
@@ -69,7 +69,7 @@
 ### 后续升级更新提示词
 
 ```text
-请帮我更新已安装的「决策导图（decision-board）」插件（路径 `~/.gemini/config/plugins/decision-board/`），从 https://github.com/hongyanghe789-ops/decision-board 拉取最新版本并做好权限/跨平台兼容检查。
+请帮我更新已安装的「决策导图（decision-board）」插件（路径 `~/.gemini/config/plugins/decision-board/`），从 https://github.com/hongyang-ai/decision-board 拉取最新版本并做好权限/跨平台兼容检查。
 ```
 
 ---
